@@ -205,7 +205,6 @@ class MonthlySplit(BaseCrossValidator):
         idx_test : ndarray
             The testing set indices for that split.
         """
-
         time = X.index if self.time_col == "index" else X[self.time_col]
         if not pd.api.types.is_datetime64_any_dtype(time):
             raise ValueError("time column must be datetime")
